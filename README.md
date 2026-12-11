@@ -25,7 +25,7 @@ I'm working on this one now. I'm looking at when and where fraud happens and whi
 
 I'm currently looking for a junior data analyst role. I'd love to connect.
 
-📧 shdfathia@gmail.com · [LinkedIn](your link)
+📧 shdfathia@gmail.com · [LinkedIn]www.linkedin.com/in/fathia-shoda-82b8aa2b1
 <!--
 **Fathiashd/Fathiashd** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 

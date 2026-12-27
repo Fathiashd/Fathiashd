@@ -1,12 +1,20 @@
 # Hi, I'm Fathia 👋
 
-I'm a data analyst from Lagos, Nigeria. I enjoy turning data into clear answers that help people make better decisions.
+I'm a data analyst from Lagos, Nigeria. This repository holds my data projects, where I turn raw datasets into clear answers that help people make better decisions.
 
 My background is in chemistry, where I learned to care about accuracy and clean results. I now bring that same care to my data work.
 
-**Tools I use:** SQL · Excel · Power BI · Tableau · Python (learning)
+**Tools I use:** SQL · Excel · Power BI · Tableau 
 
 ---
+## Skills and Tools
+
+| Category | Tools |
+|---|---|
+| Querying | SQL |
+| Analysis | Excel (data cleaning, formulas, pivot tables) |
+| Visualization | Power BI (DAX), Tableau |
+| Skills | Data cleaning, dashboards, reporting, data storytelling |
 
 ## My Projects
 
@@ -16,8 +24,7 @@ I looked at where sales were coming from and where order value could grow. The U
 **[Call Center Performance Dashboard](link)** · Excel
 I compared reps, cities, and months to see what drives calls and revenue. The rep with the most calls was not the one who earned the most, and call volume peaked in March.
 
-**Fraud Analysis Project** · SQL, Python, Tableau
-I'm working on this one now. I'm looking at when and where fraud happens and which simple rules could catch it.
+
 
 ---
 

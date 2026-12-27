@@ -18,7 +18,7 @@ My background is in chemistry, where I learned to care about accuracy and clean 
 
 ## My Projects
 
-**[E-commerce Sales Dashboard](link)** · Power BI
+**[E-commerce Sales Dashboard](https://github.com/Fathiashd/E-commerce-Sales-Dashboard/blob/main/README.md)** · Power BI
 I looked at where sales were coming from and where order value could grow. The UK sold the most, but customers there spent less per order. I suggested bundle offers and a free-delivery threshold.
 
 **[Call Center Performance Dashboard](link)** · Excel
